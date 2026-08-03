@@ -6,12 +6,12 @@ class ImsgMcp < Formula
 
   on_arm do
     url "https://github.com/msaeedsakib/imsg-mcp/releases/download/v0.1.0/imsg-mcp-aarch64-apple-darwin.tar.gz"
-    sha256 "66ca913436735e902912aba99bc2b1a7dda1b0f6b5463263ebb2e76f94342c4e"
+    sha256 "e1c2b9205a684308add3716b0528165588ba61212efa060ab4effbb81919f30e"
   end
 
   on_intel do
     url "https://github.com/msaeedsakib/imsg-mcp/releases/download/v0.1.0/imsg-mcp-x86_64-apple-darwin.tar.gz"
-    sha256 "f2e77925bff2d4629c9b710bdffd768661c369a9854dedbf2a5379e4ba45316b"
+    sha256 "db32908e947ac049158fb317cf9a4b06b1917766ce5c70ba360c814c551e6b18"
   end
 
   def install
